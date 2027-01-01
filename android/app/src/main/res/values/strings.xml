@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test JFT</string>
+    <string name="accessibility_desc">Test JFT Memerlukan Akses Aksesibilitas Untuk Menambah Performa Pada Aplikasi</string>
+    <string name="assist_a11y_desc">Membaca teks di layar hanya saat kamu menekan tombol Layar di Smooth AI. Tidak membaca otomatis.</string>
+</resources>
